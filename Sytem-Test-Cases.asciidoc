@@ -1,0 +1,237 @@
+<H1 CLASS="western" STYLE="line-height: 115%; page-break-before: auto; page-break-after: auto">
+<FONT FACE="Arial, sans-serif"><U>System Test Cases</U></FONT></H1>
+<P CLASS="western" STYLE="margin-bottom: 0cm; line-height: 115%; page-break-before: auto; page-break-after: auto">
+<BR>
+</P>
+<TABLE WIDTH=600 BORDER=1 BORDERCOLOR="#000000" CELLPADDING=7 CELLSPACING=0>
+	<COL WIDTH=57>
+	<COL WIDTH=83>
+	<COL WIDTH=119>
+	<COL WIDTH=113>
+	<COL WIDTH=156>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#d9ead3">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#d9ead3">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>SF</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#d9ead3">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Initial State</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#d9ead3">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Input</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#d9ead3">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Exp. Output</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B1</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B1</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Select
+			Bus&rdquo; screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>User selects Bus</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Selection saved,</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Switched to &ldquo;Select
+			Line&rdquo; screen</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B1</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B2</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm"><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Select
+			Line&rdquo;</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>screen</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>User selects</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Line</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Selection saved,</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Switched to &ldquo;Drive&rdquo;
+			screen</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-#passengers=0</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-next Stop displayed</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B2</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B3</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B4</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>SF_B3</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Drive&rdquo;,&rdquo;Map&rdquo;
+			or &ldquo;Stops&rdquo; screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>gps data from the
+			local device</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>GPS location sent to
+			server every 15-20 seconds with id of the bus and lines and a
+			timestamp</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B2</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B4</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Drive&rdquo;
+			screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Driver increases</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#Passengers </FONT></FONT>
+			</P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-#Passengers increased</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-information sent to
+			the sever</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B2</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B4</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Drive&rdquo;
+			screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>Driver decreases
+			#Passengers</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-#Passengers decreased
+			</FONT></FONT>
+			</P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-information sent to
+			the server</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B3</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B6</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Drive&rdquo;
+			screen or &ldquo;Stops&rdquo; screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Map&rdquo;
+			tab selected</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Switched to &ldquo;Map&rdquo;
+			screen</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-&rdquo;Map&rdquo;
+			screen shows initial map i.e. line overview</FONT></FONT></P>
+		</TD>
+	</TR>
+	<TR VALIGN=TOP>
+		<TD WIDTH=57 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>IC_B4</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=83 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>#SF_B7</FONT></FONT></P>
+		</TD>
+		<TD WIDTH=119 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Drive&rdquo;
+			screen or &ldquo;Map&rdquo; screen</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=113 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT><FONT COLOR="#000000"><SPAN STYLE="text-decoration: none">&ldquo;<FONT FACE="Arial, sans-serif"><FONT SIZE=3><SPAN STYLE="font-style: normal"><SPAN STYLE="font-weight: normal">Stops&rdquo;
+			tab selected</SPAN></SPAN></FONT></FONT></SPAN></FONT></P>
+		</TD>
+		<TD WIDTH=156 BGCOLOR="#ffffff">
+			<P CLASS="western" ALIGN=LEFT STYLE="margin-bottom: 0cm; font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-Switched to &ldquo;Stops&rdquo;
+			screen</FONT></FONT></P>
+			<P CLASS="western" ALIGN=LEFT STYLE="font-style: normal; font-weight: normal; text-decoration: none">
+			<FONT FACE="Arial, sans-serif"><FONT SIZE=3>-&rdquo;Stops&rdquo;
+			screen shows list of all stops</FONT></FONT></P>
+		</TD>
+	</TR>
+</TABLE>
+<P CLASS="western" STYLE="margin-bottom: 0cm; line-height: 115%; page-break-before: auto; page-break-after: auto">
+<I>Author: Patrick Pschorn</I></P>
+<P CLASS="western" STYLE="margin-bottom: 0cm; line-height: 115%; page-break-before: auto; page-break-after: auto">
+<I>Status: Complete, as for SRS</I></P>
+<P CLASS="western" STYLE="margin-bottom: 0cm; line-height: 115%; page-break-before: auto; page-break-after: auto">
+<I>Reviewer: Erik Gruener, Mher Ter-Tovmasyan</I></P>
+<P CLASS="western" STYLE="margin-bottom: 0cm; line-height: 115%"><I>Review
+status: Incomplete, Complete</I></P>
