@@ -2,4 +2,3 @@ Schönes Tutorial zum Einbinden von Google Maps und Geolocation in Ionic// not w
 * http://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/
 
 
-USE https://angular-maps.com/docs/getting-started.html#package-installation ?! Probiere es gerade aus.
