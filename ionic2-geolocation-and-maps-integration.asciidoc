@@ -1,4 +1,3 @@
-Schönes Tutorial zum Einbinden von Google Maps und Geolocation in Ionic// not working with typescript:
+Used the following tutorials to set up google maps:
 * http://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/
-
-
+* https://developers.google.com/maps/documentation/javascript/?hl=de
