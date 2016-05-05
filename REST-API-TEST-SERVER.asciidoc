@@ -1,0 +1,2 @@
+. . Install a json-server: https://github.com/typicode/json-server
+. . start it with your test json-file. (One can easily create one or download one)
