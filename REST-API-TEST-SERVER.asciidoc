@@ -1,2 +1,3 @@
-. . Install a json-server: https://github.com/typicode/json-server
-. . start it with your test json-file. (One can easily create one or download one)
+. Install a json-server: https://github.com/typicode/json-server
+. cd to the Test-Jon Folder
+. start server json-server -w object.json
