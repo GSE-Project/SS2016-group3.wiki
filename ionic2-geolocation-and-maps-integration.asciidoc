@@ -1,7 +1,4 @@
-Used the following tutorials to set up google maps:
-
 * http://www.joshmorony.com/ionic-2-how-to-use-google-maps-geolocation-video-tutorial/
 * https://developers.google.com/maps/documentation/javascript/?hl=de
-* https://developers.google.com/maps/documentation/directions/intro?hl=de#Waypoints (um die route zu berechnen)
-
+* https://developers.google.com/maps/documentation/directions/intro?hl=de#Waypoints
 * https://www.quora.com/How-do-you-make-an-async-function-synchronous 
