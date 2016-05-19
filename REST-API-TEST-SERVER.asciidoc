@@ -1,4 +1,7 @@
 . Install a json-server: https://github.com/typicode/json-server
 . cd to the Test-Json Folder
-. start server
- +json-server -w TestJson.json+
+. start server:
+[source,cmd]
+----
+json-server -w TestJson.json
+----
