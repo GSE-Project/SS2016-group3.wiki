@@ -1,0 +1,40 @@
+= Informations for Developer +
+
+
+
+== Coding Guidelines 
+
+
+
+* We will use the native typescript guidelines. You can find them https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines[here]. +
+
+* We will use TypeDoc, so please comment your code according to http://typedoc.io/guides/doccomments.html[these guidelines].
+
+* For the second iteration, use the _deveolpment_-branch.
+
+
+
+== Project Management
+
+
+
+* The Group's project manager will create an issue at the beginning of every week with all the tasks that should be done at the end of the week.
+
+* Everybody should document his task in a new issue, so the project manager has an overview.
+
+* Feel free to use labels 
+
+* Inform the project manager if you need help or if you can't finish the task in time.
+
+
+
+== Wiki
+
+
+
+* Please create wiki entrys for things that can be important for others. 
+
+* You can use a special asciidoc tool like http://www.asciidocfx.com/#truehow-to-install-asciidocfx[AsciidocFX].
+
+* Please use "*" for creating bullet points (better reading).
+

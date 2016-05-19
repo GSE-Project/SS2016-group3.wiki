@@ -1,3 +1,0 @@
-== Coding Guidelines
-We will use the native typescript guidelines. You can find them https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines[here]. +
-We will use TypeDoc, so please comment your code according to http://typedoc.io/guides/doccomments.html[these guidelines].
