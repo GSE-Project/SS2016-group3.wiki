@@ -1,0 +1,2 @@
+We will use the native typescript guidelines. +
+You can find them [here](https://github.com/Microsoft/TypeScript/wiki/Coding-guidelines).
