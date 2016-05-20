@@ -1,4 +1,4 @@
-Notes testate 1, 20.05.2016 (saskl)
+Notes testate 1, 20.05.2016 (saskl)  
 
 - include route on/around campus and walk/drive it to test app
 - updates only after 100m to 150m difference
@@ -10,7 +10,7 @@ Notes testate 1, 20.05.2016 (saskl)
 - test on running devices including ios
 - comments on system functions which are not in the document but already implemented (e.g. changeLanguage)
 
-Iteration 2:
-1. the server group has to catch updates
-2. integration, configure interfaces
-3. deploy server
+Iteration 2:  
+1. the server group has to catch updates  
+2. integration, configure interfaces  
+3. deploy server  
