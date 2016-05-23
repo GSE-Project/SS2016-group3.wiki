@@ -10,7 +10,11 @@
 
 * We will use TypeDoc, so please comment your code according to http://typedoc.io/guides/doccomments.html[these guidelines].
 
-* For the second iteration, use the _deveolpment_-branch.
+* For the second iteration, use the _deveolp_-branch. 
+
+* Feel free to add another branch with experimental stuff. 
+
+* Commit always with the issue number in your commit message. ALWAYS!!! 
 
 
 
