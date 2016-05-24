@@ -1,8 +1,8 @@
 ### Testing
 
-1.To run test open the Busdrive directory in the Terminal
+1. To run test open the Busdrive directory in the Terminal
 2. type: npm install #to install all the necessary directories.
-3. typ: karma start karma.conf.js
+3. type: karma start karma.conf.js
 
 Problems: Unknown error.
 
