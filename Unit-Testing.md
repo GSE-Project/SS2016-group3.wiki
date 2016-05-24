@@ -12,3 +12,10 @@ Karma (https://karma-runner.github.io) is an open source test runner which runs 
 
 Jasmine
 
+Jasmine (http://jasmine.github.io/) is a framework for behavior-driven JavaScript testing.
+Here (http://jasmine.github.io/edge/introduction.html) you can find an introduction on how to write tests (they are called 'specs') with Jasmine. Every spec should contain one 'describe' and at least one 'it' to define a test case. The files should be named like this: *Spec.ts
+They should be in: BusDriveApp/test/**/
+
+**Unit Tests müssen noch geschrieben werden.**
+
+
