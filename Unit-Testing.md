@@ -6,4 +6,9 @@ Travis CI (https://travis-ci.org/) is an open source system to run your written 
 
 Karma/Jasmine
 
+Karma (https://karma-runner.github.io) is an open source test runner which runs predefined JavaScript tests inside a browser (in our case PhantomJS). Thereby it works with almost every testing framework (e.g. Jasmine). It also preprocesses the tests so they can run inside of the browser correctly.
+
+**Hilfe wird beim Beseitigen von Error Nachrichten benötigt, die unter anderem durch fehlende Typings der App entstehen**
+
 Jasmine
+
