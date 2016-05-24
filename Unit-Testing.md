@@ -1,4 +1,10 @@
-To run test open the Busdrive directory in the Terminal and type karma start karma.conf.js
+### Testing
+
+1.To run test open the Busdrive directory in the Terminal
+2. type: npm install #to install all the necessary directories.
+3. typ: karma start karma.conf.js
+
+Problems: Unknown error.
 
 
 Travis CI
@@ -21,5 +27,4 @@ The files should be named like this: `*Spec.ts`
 They should be in: `BusDriveApp/test/**/`
 
 **Unit Tests müssen noch geschrieben werden.**
-
 
