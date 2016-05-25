@@ -37,6 +37,7 @@
 
 
 * Please create wiki entrys for things that can be important for others. 
+* *Use Asciidoc*
 
 * You can use a special asciidoc tool like http://www.asciidocfx.com/#truehow-to-install-asciidocfx[AsciidocFX].
 
