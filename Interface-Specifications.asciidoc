@@ -2,9 +2,9 @@
 
 == How it will work
 
-* When the driver selected the line and the bus. We will send this information via the **./updateBusStatus** interface. In a further iteration we will also send a flag if we start a our or if we end it. 
+* When the driver selects the line and the bus. We will send the information via the **./updateBusStatus** interface. In a further iteration, we will also send a flag- if the driver starts a tour or if he ends it. 
 
-* Then we send after a several interval (time or distance) always our position via the **./realTimeDate** interface.
+* While driving, we will send our position via the **./realTimeDate** interface in a specific interval (time and distance).
 
 == Docuentation
 
@@ -14,4 +14,4 @@ The interface specifications are linked below:
 
 * https://github.com/GSE-Project/SS2016-group1/wiki/interface[Interface meeting G1-G3]
 
-* The complete specifications are in the corresponding Google Doc
+* You can find the complete specification in the corresponding Google Doc
