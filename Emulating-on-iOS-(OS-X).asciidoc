@@ -30,5 +30,11 @@ $ sudo chmod +x hooks/after_prepare/010_add_platform_class.js
 ----
 $ sudo chown -R yourUsername ~/.config 
 ----
+* if you have Problems with Cordova, try to open the project in xCode and emulate it. If there are Cordova Libs missing, include Header Search Pathslike described https://forum.ionicframework.com/t/cordova-cdvviewcontroller-h-file-not-found-in-xcode-7-1-beta/32232/3[here].
+----
+Add this line to your Build Settings -> Header Search Paths:
+"$(OBJROOT)/UninstalledProducts/$(PLATFORM_NAME)/include" 
+----
+
 If you have messed up your whole system, try to re-install everything starting with ionic, then cordova, Xcode and finally node.js.
 ____
