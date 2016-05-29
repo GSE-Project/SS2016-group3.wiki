@@ -1,0 +1,34 @@
+== This is a Guide for emulating our Application on iOS on OS X.
+Make sure you have admin rights.
+
+* install Xcode from AppStore.
+* cd to the Ionic App folder. Make sure you have all native packages installed with
+----
+$ sudo npm install
+----
+* also make sure you have Cordova installed with
+----
+$ sudo npm install cordova -g
+$ cordova telemetry on
+----
+* add iOS platform with
+----
+$ ionic platform add ios
+----
+* now emulate on iOS. Put --target="iPhone-6s" to specify a target device and --lc for live reload
+----
+$ ionic emulate ios 
+----
+____
+**Hints:**
+
+* to fix permissions for EACCESS error use
+----
+$ sudo chmod +x hooks/after_prepare/010_add_platform_class.js
+---- 
+* if you still have trouble with permissions, try 
+----
+$ sudo chown -R yourUsername ~/.config 
+----
+If you have messed up your whole system, try to re-install everything starting with ionic, then cordova, Xcode and finally node.js.
+____
