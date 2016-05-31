@@ -1,0 +1,8 @@
+* add iOS platform folder with "ionic emulate ios" or "ionic build ios" and add https://github.com/apache/cordova-plugin-geolocation/blob/master/src/ios/CDVLocation.m[CDVLocation.m] to the platform/ios/BusDriveApp/Plugins folder
+
+* in Xcode, navigate to BusDriveApp-Info.plist and add following lines:
+----
+NSLocationAlwaysUsageDescription / String / Permissions Message for App even when not in use
+NSLocationWhenInUseUsageDescription / String / Permissions Message for App when in use
+---- 
+Add your apple id as account to Xcode and connect the device to your Mac. Select it as build target and click the run button.
