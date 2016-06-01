@@ -1,4 +1,3 @@
-== This is a Guide for emulating Ionic2 Applications on iOS on OS X.
 Make sure you have admin rights.
 
 * install Xcode from AppStore.
