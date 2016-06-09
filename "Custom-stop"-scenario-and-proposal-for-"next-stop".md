@@ -7,6 +7,7 @@ a) an additional list where you can swipe right to accept or swipe left to refus
 b) On receiving new custom stops a pop up for each one is shown and the Bus driver has to react to them
 4. The Bus driver chooses to accept or decline a custom stop and the app sends a update request to the server
 5. When reaching a custom stop and picking up the citizen the Bus driver swipes the element on the list to send an update request to the server (if the person doesn’t show up the Bus driver could swipe in the other direction to mark the request as “NOSHOW”)
+
 Question: Do you think the amount of interactions is okay?
 
 ## Proposal for reaching a stop
