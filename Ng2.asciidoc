@@ -1,0 +1,3 @@
+= Ng2 Translate =
+
+Here is a really easy tutorial for using NG2. https://blog.thecodecampus.de/ionic2-angular2-translate-internationalize-localize-app/[Link]
