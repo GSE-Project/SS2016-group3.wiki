@@ -1,6 +1,23 @@
-* add iOS platform folder with "ionic emulate ios" or "ionic build ios" and add https://github.com/apache/cordova-plugin-geolocation/blob/master/src/ios/CDVLocation.m[CDVLocation.m] to the platform/ios/BusDriveApp/Plugins folder
+Preparation: Execute the following Commands/ Instructions in your /BusDriveApp directory.
 
-* in Xcode, navigate to BusDriveApp-Info.plist and add following lines:
+* +npm install --unsafe-perm=true+
+
+* follow https://cordova.apache.org/docs/en/latest/guide/platforms/ios/index.html#installing-the-requirements[iOS Platform Guide] Instructions to install xCode and it's deployment tools
+
+* +sudo npm install -g cordova+
+
+* +sudo chown -R Privat ~/.config+
+
+* +sudo chmod +x hooks/after_prepare/010_add_platform_class.js+
+
+* +ionic platform add ios+ 
+
+* add iOS platform folder with ("ionic emulate ios") "ionic build ios" and try to run the created .xcode project.
+Depending on the error message, it is possible, that 
+- you need to fix the CordovaLib path in xCode/Preferences/Locations Source Trees tab.  
+- add https://github.com/apache/cordova-plugin-geolocation/blob/master/src/ios/CDVLocation.m[CDVLocation.m] or a similar file to the platform/ios/BusDriveApp/Plugins folder
+- you should add "$(OBJROOT)/UninstalledProducts/$(PLATFORM_NAME)/include" to Build Settings / Header Search Paths <- most recommend solution
+- in Xcode, navigate to BusDriveApp-Info.plist and add following lines:
 ----
 NSLocationAlwaysUsageDescription / String / Permissions Message for App even when not in use
 NSLocationWhenInUseUsageDescription / String / Permissions Message for App when in use
