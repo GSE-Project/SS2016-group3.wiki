@@ -16,7 +16,7 @@ Preparation: Execute the following Commands/ Instructions in your /BusDriveApp d
 Depending on the error message, it is possible, that 
 - you need to fix the CordovaLib path in xCode/Preferences/Locations Source Trees tab.  
 - add https://github.com/apache/cordova-plugin-geolocation/blob/master/src/ios/CDVLocation.m[CDVLocation.m] or a similar file to the platform/ios/BusDriveApp/Plugins folder
-- you should add "$(OBJROOT)/UninstalledProducts/$(PLATFORM_NAME)/include" to Build Settings / Header Search Paths <- most recommend solution
+- you should add "$(OBJROOT)/UninstalledProducts/$(PLATFORM_NAME)/include" to Build Settings / Header Search Paths and remove the similar looking path <- most suiting solution
 - in Xcode, navigate to BusDriveApp-Info.plist and add following lines:
 ----
 NSLocationAlwaysUsageDescription / String / Permissions Message for App even when not in use
