@@ -12,8 +12,7 @@ Preparation: Execute the following Commands/ Instructions in your /BusDriveApp d
 
 * +ionic platform add ios+ 
 
-* Try to run the created .xcode project, which you will find inside platform/ios
-Depending on the error message, it is possible, that 
+* Try to run the created .xcode project, which you will find inside platform/ios. Depending on the error message, it is possible, that 
 - you need to fix the CordovaLib path in xCode/Preferences/Locations Source Trees tab.  
 - add https://github.com/apache/cordova-plugin-geolocation/blob/master/src/ios/CDVLocation.m[CDVLocation.m] or a similar file to the platform/ios/BusDriveApp/Plugins folder
 - you should add "$(OBJROOT)/UninstalledProducts/$(PLATFORM_NAME)/include" to Build Settings / Header Search Paths and remove the similar looking path <- most suiting solution
