@@ -2,9 +2,32 @@
 
 Here is a really easy tutorial for using NG2. https://blog.thecodecampus.de/ionic2-angular2-translate-internationalize-localize-app/[Link]
 
-## Adding a new translation to the app.
+## How to translate a word
 
-1. Go to the www/assets/i18n/de.json and copy the entire list into a new json in the same folder.
-2. Translate the words on the right into the new language.
-3. Go to app/components/setting.ts and add the new language to the changeLanguage(lang) function.
-4. Add the Language in the setting.html file.
+* Add to imports
+
+`import {TranslateService, TranslatePipe} from 'ng2-translate/ng2-translate';`
+
+* Add e translate service to your constructor
+
+` private  translate: TranslateService`
+
+* In your `@component` section add a new pipe
+
+`pipes: [TranslatePipe]`
+
+* You can use the pipe to translate in your .html-file
+
+`{{ "key" | translate }}`
+
+* To get a translation in your .ts-file use
+
+`this.translate.instant("key");`
+
+## Adding a new language to the app
+
+* Navigate to the `www/assets/i18n/` and create a JSON-file named after the language you want to translate to.
+* You can copy the content form an other JSON-file to your new file, so you have already all the variabels you want to translate.
+* Translate the words on the right into the new language.
+* Go to app/components/setting.ts and add the new language to the changeLanguage(lang) function.
+* Add the Language in the setting.html file.
