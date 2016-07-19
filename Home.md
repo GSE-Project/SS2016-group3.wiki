@@ -1,1 +1,1 @@
-Welcome to the SS2016-group3 wiki!
+Welcome to the GSE-Project SS2016 Group 3 wiki!
