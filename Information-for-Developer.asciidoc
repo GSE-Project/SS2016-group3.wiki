@@ -1,4 +1,4 @@
-= Informations for Developer +
+= Information for Developer +
 
 
 
