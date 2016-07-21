@@ -1,6 +1,8 @@
 = Information for Developer +
 
+== Known issues
 
+Watch for the abandoned label in the issue tracker.
 
 == Coding Guidelines 
 
@@ -42,4 +44,3 @@
 * You can use a special asciidoc tool like http://www.asciidocfx.com/#truehow-to-install-asciidocfx[AsciidocFX].
 
 * Please use "*" for creating bullet points (better reading).
-
