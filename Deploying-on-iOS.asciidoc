@@ -1,3 +1,5 @@
+# SEE abandoned issue #80 for iOS deploy
+
 Preparation: Execute the following Commands/ Instructions in your /BusDriveApp directory.
 
 * +npm install --unsafe-perm=true+
